@@ -1,0 +1,262 @@
+
+<style>
+        body {
+            background-image: url("static/asylum1.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .navbar {
+            opacity: 20px;
+            border-bottom: 2px solid white;
+            background-image: url("static/mentalhospital2.jpg");
+            opacity: 90%;
+        }
+        .mhpt {
+            width: 200px;
+            color: black;
+            background-color: white;
+            font-size: 30px;
+            text-align: center;
+            justify-self: center;
+            list-style: none;
+            align-self: center;
+            box-shadow: white 1px 2px 2px 2px;
+        }
+        .mhpt:hover {
+            color: black;
+            background-color: white;
+        }
+        .menu {
+            color: white;
+            background-color: transparent;
+            font-size: 20px;
+            text-decoration: none;
+            list-style: none;
+            margin: 10px;
+            display: inline-block;
+        }
+        .unorderedlist {
+            text-decoration: none;
+        }
+        .menu:hover {
+            color: black;
+            cursor: pointer;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .slides {
+            position: relative;
+            display: flex;
+            overflow: hidden;
+            scroll-snap-type: mandatory;
+            scroll-behavior: smooth;
+            max-width: 600px;
+            max-height: 400px;
+            margin-left: 10px;
+            margin-top: 20px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 3px 4px 4px 4px black;
+        }
+
+        .img2 {
+            scroll-snap-align: start;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            margin: 0 auto;
+            animation-name: animate;
+            animation-duration: 15s;
+            animation-iteration-count: infinite;
+        }
+        .buttons {
+            margin-left: 280px;
+        }
+        .buttons a {
+            border-radius: 0.5rem;
+            border: 5px solid white;
+            background-color: transparent;
+            display: inline-block;
+            position: relative;
+            opacity: 1;
+        }
+
+        .buttons a:hover {
+            border: 8px solid black;
+        }
+
+        .buttons a:checked {
+            border: 20px solid skyblue;
+        }
+        .divinput{
+            margin-left: 680px;
+            position: absolute;
+            top: 23%;
+        }
+        .input1{
+            font-size: 20px;
+            width: 200px;
+        }
+        .inputtitle{
+            background-color: black;
+            color: white;
+            border: 2px solid white;
+            box-shadow: white 1px 2px 2px 2px;
+            font-size: 20px;
+            width: 220px;
+        }
+        .btn1{
+            color: white;
+            background-color: black;
+            box-shadow: 2px 3px 3px 3px white;
+            font-size: 20px;
+        }
+        .npf{
+            background-color: black;
+            color: white;
+            box-shadow: 2px 3px 3px 3px white;
+            width: 350px;
+            position: absolute;
+            left: 45%;
+            top: 35%;
+            font-size: 40px;
+        }
+        .responsecontainer{
+            margin-top: 50px;
+        }
+        td{
+            background-color: black;
+            color: white;
+            font-size: 15px;
+            border: 2px solid white;
+        }
+        tr{
+            background-color: black;
+            color: white;
+            font-size: 15px;
+            border: 2px solid white;
+        }
+        th{
+            background-color: black;
+            color: white;
+            font-size: 15px;
+            border: 2px solid white;
+        }
+        table{
+            top: 40%;
+            position: absolute;
+            left: 50%;
+        }
+        .btn2{
+            text-decoration: none;
+            background-color: white;
+            color: black;
+            border-radius: 2px;
+            box-shadow: 1px 2px 2px 2px white;
+        }
+        a:hover {
+            background-color: white;
+            color: black;
+            box-shadow: white 1px 2px 2px 2px;
+        }
+        @keyframes animate{
+            0%{
+                transform: translateX(0);
+            }
+            25%{
+                transform: translateX(-100%);
+            }
+            50%{
+                transform: translateX(-200%);
+            }
+            75%{
+                transform: translateX(-300%);
+            }
+            100%{
+                transform: translateX(-400%);
+            }
+        }
+    </style>
+    <title>MasterWebsite</title>
+    {% block head %}
+    <head>
+    <nav class="navbar">
+        <br>
+        <li class="mhpt">Mental Hospital Patient Tracker</li>
+        <ul class="unorderedlist">
+            <li class="menu"><a href="/">Home</a></li>
+            <li class="menu"><a href="content">Content</a></li>
+            <li class="menu"><a href="contactus">Contact Us</a></li>
+            <li class="menu"><a href="aboutus">About Us</a></li>
+        </ul>
+        </nav>
+    </head>
+    {% endblock %}
+    {% block body %}
+    <body>
+        <div class="slides">
+            <img src="static/mentalhospital2.jpg" class="img2" id="slide1">
+            <img src="static/patients.jpg" class="img2" id="slide2">
+            <img src="static/patients2.jpg" class="img2" id="slide3">
+            <img src="static/patient.avif" class="img2" id="slide4">
+            <img src="static/asylum2.jpg" class="img2" id="slide5">
+            </div>
+            <div class="buttons">
+                <a href="#slide1"></a>
+                <a href="#slide2"></a>
+                <a href="#slide3"></a>
+                <a href="#slide4"></a>
+                <a href="#slide5"></a>
+            </div>
+            
+        <div class="divinput">
+            <h1 class="inputtitle">Please enter patient info</h1>
+        <form action="#" method="post">
+            <input type="text" name="patient" placeholder="Enter patient name" class="input1">
+            <input type="text" name="disorder" placeholder="Enter disorder name" class="input1">
+            <br>
+            <input type="text" name="age" placeholder="Enter age" class="input1">
+            <input type="text" name="address" placeholder="Enter address" class="input1">
+            <input type="submit" class="btn1" value="Add Patient">
+            </form>
+            </div>
+        </div>
+
+        {% if mypatients | length < 1 %}
+        <h3 class="npf">No patients found!</h3>
+        {% else %}
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Patients</th>
+                <th>Disorders</th>
+                <th>Age</th>
+                <th>Address</th>
+                <th>Diagnosis</th>
+                <th>Actions</th>
+            </tr>
+            {% for patient in mypatients%}
+            <tr>
+                <td>{{ patient.id }}</td>
+                <td>{{ patient.patient }}</td>
+                <td>{{ patient.disorder }}</td>
+                <td>{{ patient.age }}</td>
+                <td>{{ patient.address }}</td>
+                <td>{{ patient.diagnosis.strftime("%B %d, %Y") }}</td>
+                <td>
+                    <a href="/delete/{{ patient.id }}" class="btn2">Delete</a>
+                    <a href="/update/{{ patient.id }}" class="btn2">Update</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+        {% endif %}
+
+        <footer class="footer">
+
+        </footer>
+    </body>
+    {% endblock %}

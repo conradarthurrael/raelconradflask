@@ -1,0 +1,33 @@
+{% block head %}
+<title>Edit Your patient here</title>
+{% endblock %}
+<style>
+body{
+    background-color: black;
+    color: white;
+}
+input{
+    font-size: 20px;
+}
+.btn3{
+    color: black;
+    background: white;
+    box-shadow: white 1px 2px 2px 2px;
+}
+</style>
+{% block body %}
+<body>
+<div class="divholder">
+    <h1>Edit Your patient here</h1>
+    <form action="/update/{{ patient.id }}" method="post">
+        <input type="text" name="patient" value="{{ patient.patient }}" />
+        <input type="text" name="disorder" value="{{ patient.disorder }}" />
+        <br>
+        <input type="text" name="age" value="{{ patient.age }}" />
+        <input type="text" name="address" value="{{ patient.address }}" />
+        <br>
+        <input type="submit" value="Update Patient" class="btn3"/>
+    </form>
+</div>
+</body>
+{% endblock %}
